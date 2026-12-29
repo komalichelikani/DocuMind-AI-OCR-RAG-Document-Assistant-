@@ -1,0 +1,43 @@
+--- Model: llama3.1
+STATUS 200
+TEXT {"model":"llama3.1","created_at":"2026-07-10T10:24:01.7596796Z","message":{"role":"assistant","content":"Hello, I'm here to assist you with any questions or tasks you may have!"},"done":true,"done_reason":"stop","total_duration":76585521600,"load_duration":3295553200,"prompt_eval_count":27,"prompt_eval_duration":234717000,"eval_count":18,"eval_duration":3861643000}
+JSON {
+  "model": "llama3.1",
+  "created_at": "2026-07-10T10:24:01.7596796Z",
+  "message": {
+    "role": "assistant",
+    "content": "Hello, I'm here to assist you with any questions or tasks you may have!"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 76585521600,
+  "load_duration": 3295553200,
+  "prompt_eval_count": 27,
+  "prompt_eval_duration": 234717000,
+  "eval_count": 18,
+  "eval_duration": 3861643000
+}
+
+--- Model: llama3.1:latest
+STATUS 200
+TEXT {"model":"llama3.1:latest","created_at":"2026-07-10T10:24:06.467598Z","message":{"role":"assistant","content":"Hello, how can I assist you today?"},"done":true,"done_reason":"stop","total_duration":2646369300,"load_duration":466198200,"prompt_eval_count":27,"prompt_eval_duration":191658000,"eval_count":10,"eval_duration":1982945000}
+JSON {
+  "model": "llama3.1:latest",
+  "created_at": "2026-07-10T10:24:06.467598Z",
+  "message": {
+    "role": "assistant",
+    "content": "Hello, how can I assist you today?"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2646369300,
+  "load_duration": 466198200,
+  "prompt_eval_count": 27,
+  "prompt_eval_duration": 191658000,
+  "eval_count": 10,
+  "eval_duration": 1982945000
+}
+
+--- Model: qwen3.6:latest
+REQUEST ERROR ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)"))
+

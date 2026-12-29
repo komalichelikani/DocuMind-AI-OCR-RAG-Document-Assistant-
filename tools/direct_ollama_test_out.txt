@@ -1,0 +1,13 @@
+--- Model: llama3.1:latest
+REQUEST ERROR ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)"))
+
+--- Model: bge-m3:latest
+STATUS 400
+TEXT: {"error":"\"bge-m3:latest\" does not support chat"}
+JSON: {
+  "error": "\"bge-m3:latest\" does not support chat"
+}
+
+--- Model: qwen3.6:latest
+REQUEST ERROR ReadTimeout(ReadTimeoutError("HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)"))
+

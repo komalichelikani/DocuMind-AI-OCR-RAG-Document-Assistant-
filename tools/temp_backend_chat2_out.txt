@@ -1,0 +1,51 @@
+Payload: {"query": "what is soft skills", "history": [], "model": "llama3.1", "mode": "grounded"}
+STATUS 200
+HEADERS {'date': 'Fri, 10 Jul 2026 10:24:16 GMT', 'server': 'uvicorn', 'content-length': '4767', 'content-type': 'application/json'}
+TEXT {"answer":"assistant","chunks":[{"content":"SOFT SKILLS ASSIGNMENT\nProfessional Communication — Product Squads\nSubmitted by: Komali\nRole: Software Engineer\nDate: July 5, 2026","source":"Soft_Skills_Assignment_Person_komali.pdf","page":1,"confidence":1.0,"method":"Native PDF","similarity_score":0.5920964181423187},{"content":"SUMMARY\nThis assignment reflects a software engineer's dedication to both technical excellence and\nprofessional communication. Strong technical skills are essential, but the ability to communicate\nclearly, respectfully, and effectively is what builds trust, drives collaboration, and advances\ncareers.\nTask\nKey Principle Demonstrated\n1. Professional Email\nClarity, respect for time, structured and polite\nrequests\n2. Communication Improvement\nContext, specificity, ownership, and collaborative\ntone\n3. Technical Explanation\nAudience adaptation, relatable analogies, impact\nfocus\n4. Meeting Communication\nCourage to contribute, humility in delivery,\nstrategic timing\n5. Giving Feedback\nWork-focused, specific, supportive, and\nactionable\n6. Receiving Feedback\nGratitude, clarification, immediate action, and\nhabit-building\n7. Communication Analysis\nProactive communication, private criticism, and\naudience awareness","source":"Soft_Skills_Assignment_Person_komali.pdf","page":11,"confidence":1.0,"method":"Native PDF","similarity_score":0.27062177658081055},{"content":"7 Al Terms You Need to Know: Agents, RAG,ASI & More\n{03\nBM\nIBM TechnologyCNIC\nMcp\n5\nAi\nLalge\n@ASONING\nMo€\nModec\nvector\nDATaBASc\nasi\n:35\n11.04\nRy\nRaG\nMore videos\nVoulube\nIU\n\nSnt\nI\n4tifa\n3l4","source":"Screenshot 2026-07-09 110126.png","page":1,"confidence":0.4534166250227883,"method":"OCR (EasyOCR)","similarity_score":0.17027831077575684},{"content":"Interactive Q&A Session\nModel: Ilama3.1\nDocuMind Al\nOCR\nRAG Assistant\nhi\nSystem Health\nONLINE\nOllama API\nConnected\nHello! How can\nassist you today?\nUPLOADED FILES (1)\nRetrieved Context Citations (S)Click to inspect\nSoft_Skills_Assignment_Person_\nko:.\n364.7 KB\n11 pages\nOCR Conf:\nNative (100%)\nsubmitted by?\nLLM CONFIG SETTINGS\nAn unexpected error occurred:\nRetrieved Context Citations (S)Click to inspect\nAsk a question about the uploaded documents_\n0\nClear Knowledge Base\nContext matched automatically from FAISS. Low LLM temperature\napplied for high citation accuracy:","source":"Screenshot 2026-07-09 173427.png","page":1,"confidence":0.8710089876906347,"method":"OCR (EasyOCR)","similarity_score":0.14942729473114014},{"content":"Mistake 2: The Public Accusation\nAspect\nDetails\nWhat happened\nDuring a group project, a student sent an angry\nemail to the entire class mailing list (including the\nprofessor) accusing another team of \"copying our\nidea.\" The email was emotionally charged, lacked\nevidence, and named specific individuals.\nImpact\nThe accused team felt attacked and threatened to\nescalate the matter to the ethics committee. The\nprofessor had to intervene, and the sender lost\nsignificant credibility. The conflict distracted the\nentire class from project work for an entire week.\nHow it could have been handled better\nThe concern should have been addressed\nprivately and with evidence: speak directly to the\nindividuals involved first, with specific examples\nand a calm, collaborative tone. If unresolved,\nescalate privately to the professor. The training\nteaches \"praise in public, criticize in private\" and\nthe importance of assuming positive intent before\nmaking accusations.\nMistake 3: The Jargon-Filled Presentation\nAspect\nDetails\nWhat happened\nDuring a final project demo to faculty and industry\nmentors, a teammate delivered the entire\npresentation using dense technical jargon (e.g.,\n\"We used CNNs with ReLU activation and Adam\noptimization on the GPU cluster\"). The non-\ntechnical judges appeared confused and asked no\nfollow-up questions.\nImpact\nThe team received lower scores on\n\"communication and p
+JSON {
+  "answer": "assistant",
+  "chunks": [
+    {
+      "content": "SOFT SKILLS ASSIGNMENT\nProfessional Communication \u2014 Product Squads\nSubmitted by: Komali\nRole: Software Engineer\nDate: July 5, 2026",
+      "source": "Soft_Skills_Assignment_Person_komali.pdf",
+      "page": 1,
+      "confidence": 1.0,
+      "method": "Native PDF",
+      "similarity_score": 0.5920964181423187
+    },
+    {
+      "content": "SUMMARY\nThis assignment reflects a software engineer's dedication to both technical excellence and\nprofessional communication. Strong technical skills are essential, but the ability to communicate\nclearly, respectfully, and effectively is what builds trust, drives collaboration, and advances\ncareers.\nTask\nKey Principle Demonstrated\n1. Professional Email\nClarity, respect for time, structured and polite\nrequests\n2. Communication Improvement\nContext, specificity, ownership, and collaborative\ntone\n3. Technical Explanation\nAudience adaptation, relatable analogies, impact\nfocus\n4. Meeting Communication\nCourage to contribute, humility in delivery,\nstrategic timing\n5. Giving Feedback\nWork-focused, specific, supportive, and\nactionable\n6. Receiving Feedback\nGratitude, clarification, immediate action, and\nhabit-building\n7. Communication Analysis\nProactive communication, private criticism, and\naudience awareness",
+      "source": "Soft_Skills_Assignment_Person_komali.pdf",
+      "page": 11,
+      "confidence": 1.0,
+      "method": "Native PDF",
+      "similarity_score": 0.27062177658081055
+    },
+    {
+      "content": "7 Al Terms You Need to Know: Agents, RAG,ASI & More\n{03\nBM\nIBM TechnologyCNIC\nMcp\n5\nAi\nLalge\n@ASONING\nMo\u20ac\nModec\nvector\nDATaBASc\nasi\n:35\n11.04\nRy\nRaG\nMore videos\nVoulube\nIU\n\nSnt\nI\n4tifa\n3l4",
+      "source": "Screenshot 2026-07-09 110126.png",
+      "page": 1,
+      "confidence": 0.4534166250227883,
+      "method": "OCR (EasyOCR)",
+      "similarity_score": 0.17027831077575684
+    },
+    {
+      "content": "Interactive Q&A Session\nModel: Ilama3.1\nDocuMind Al\nOCR\nRAG Assistant\nhi\nSystem Health\nONLINE\nOllama API\nConnected\nHello! How can\nassist you today?\nUPLOADED FILES (1)\nRetrieved Context Citations (S)Click to inspect\nSoft_Skills_Assignment_Person_\nko:.\n364.7 KB\n11 pages\nOCR Conf:\nNative (100%)\nsubmitted by?\nLLM CONFIG SETTINGS\nAn unexpected error occurred:\nRetrieved Context Citations (S)Click to inspect\nAsk a question about the uploaded documents_\n0\nClear Knowledge Base\nContext matched automatically from FAISS. Low LLM temperature\napplied for high citation accuracy:",
+      "source": "Screenshot 2026-07-09 173427.png",
+      "page": 1,
+      "confidence": 0.8710089876906347,
+      "method": "OCR (EasyOCR)",
+      "similarity_score": 0.14942729473114014
+    },
+    {
+      "content": "Mistake 2: The Public Accusation\nAspect\nDetails\nWhat happened\nDuring a group project, a student sent an angry\nemail to the entire class mailing list (including the\nprofessor) accusing another team of \"copying our\nidea.\" The email was emotionally charged, lacked\nevidence, and named specific individuals.\nImpact\nThe accused team felt attacked and threatened to\nescalate the matter to the ethics committee. The\nprofessor had to intervene, and the sender lost\nsignificant credibility. The conflict distracted the\nentire class from project work for an entire week.\nHow it could have been handled better\nThe concern should have been addressed\nprivately and with evidence: speak directly to the\nindividuals involved first, with specific examples\nand a calm, collaborative tone. If unresolved,\nescalate privately to the professor. The training\nteaches \"praise in public, criticize in private\" and\nthe importance of assuming positive intent before\nmaking accusations.\nMistake 3: The Jargon-Filled Presentation\nAspect\nDetails\nWhat happened\nDuring a final project demo to faculty and industry\nmentors, a teammate delivered the entire\npresentation using dense technical jargon (e.g.,\n\"We used CNNs with ReLU activation and Adam\noptimization on the GPU cluster\"). The non-\ntechnical judges appeared confused and asked no\nfollow-up questions.\nImpact\nThe team received lower scores on\n\"communication and presentation\" despite strong\ntechnical work. One judge later commented, \"I\ncould not tell if this was impressive because I did\nnot understand what they did.\"\nHow it could have been handled better\nAudience-aware communication: lead with the\nproblem and impact (\"We built a tool that helps\ndoctors detect diseases 30% faster\"), explain\ntechnical choices in plain language (\"We used a\ntype of AI that learns from medical images\"), and\nkeep detailed technical slides as backup. The\ntraining emphasizes knowing your audience and\nleading with value, not mechanics.",
+      "source": "Soft_Skills_Assignment_Person_komali.pdf",
+      "page": 10,
+      "confidence": 1.0,
+      "method": "Native PDF",
+      "similarity_score": 0.14390385150909424
+    }
+  ],
+  "model_used": "llama3.1",
+  "status": "success"
+}
